@@ -1,0 +1,135 @@
+@charset "UTF-8";
+
+/* Todas as demais mídias */
+
+/* Typical Device Breakpoints
+------------------------------
+Pequenas telas: 320-480px
+Celular: 481-767px
+Tablet: 768-1024px
+Desktop: 1200px 
+Grandes telas: acima de 1200px
+*/
+
+@media print { /* IMPRESSÃO */
+    * {
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    main {
+        border: 1px solid black;
+        width: 100vw;
+    }
+
+    main::after {
+        content: "Versão de impressora editada por Herick Nauã naua4444.github.io/html-css/...";
+        font-size: 0.5em;
+        text-decoration: overline;
+    }
+
+    main h1 {
+        text-shadow: none;
+        color: black;
+    }
+
+
+    img#phone {
+    display: none;
+    }
+
+    img#tablet {
+        display: none;
+    }
+
+    img#impre {
+        display: block;
+    }
+
+    img#desktop {
+        display: none;
+    }
+
+    img#tv {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {   /* TABLET */
+    body {
+        background-image: url(../imagens/back-tablet.jpg);
+    }
+
+    img#phone {
+    display: none;
+    }
+
+    img#tablet {
+        display: block;
+    }
+
+    img#impre {
+        display: none;
+    }
+
+    img#desktop {
+        display: none;
+    }
+
+    img#tv {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 1025px) and (max-width: 1200px) {   /* DESKTOP */
+    body {
+        background: url(../imagens/back-pc.jpg);
+    }
+
+    img#phone {
+    display: none;
+    }
+
+    img#tablet {
+        display: none;
+    }
+
+    img#impre {
+        display: none;
+    }
+
+    img#desktop {
+        display: block;
+    }
+
+    img#tv {
+        display: none;
+    }
+    
+}
+
+@media screen and (min-width: 1200px) {    /* GRANDES TELAS */
+    body {
+        background: url(../imagens/back-tv.jpg);
+    }
+
+    img#phone {
+    display: none;
+    }
+
+    img#tablet {
+        display: none;
+    }
+
+    img#impre {
+        display: none;
+    }
+
+    img#desktop {
+        display: none;
+    }
+
+    img#tv {
+        display: block;
+    }
+    
+}

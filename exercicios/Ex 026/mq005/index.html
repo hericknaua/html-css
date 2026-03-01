@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="stylesheet" href="estiloa/style.css" media="all">
+    <link rel="stylesheet" href="estiloa/celular.css" media="screen and (min-width: 360px) and (max-width: 650px)">
+</head>
+<body onresize="tam()">
+    <header>
+        <h1>Meu Site</h1>
+        <div onclick="clickMenu()"><span class="material-symbols-outlined">menu</span></div>
+        <nav id="burguer">
+            <ul>
+                <li><a href="">Opção 1</a></li>
+                <li><a href="">Opção 2</a></li>
+                <li><a href="">Opção 3</a></li>
+                <li><a href="">Opção 4</a></li>
+                <li><a href="">Opção 5</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Testando Media Queries</h2>
+
+        <article>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui quas velit odio nostrum eaque voluptates iure. Necessitatibus sunt distinctio unde neque hic velit veniam? Pariatur fugit cupiditate eius quaerat voluptatum? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit animi adipisci corporis odio laudantium cum inventore! Voluptatibus dicta libero voluptatum doloribus! Obcaecati esse aspernatur dolor minus qui accusamus nobis dolore? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro adipisci numquam modi asperiores quos vel veritatis, dicta, quisquam mollitia maiores perspiciatis laudantium! Soluta saepe, quaerat doloremque id sapiente cum laborum.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui quas velit odio nostrum eaque voluptates iure. Necessitatibus sunt distinctio unde neque hic velit veniam? Pariatur fugit cupiditate eius quaerat voluptatum? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit animi adipisci corporis odio laudantium cum inventore! Voluptatibus dicta libero voluptatum doloribus! Obcaecati esse aspernatur dolor minus qui accusamus nobis dolore? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro adipisci numquam modi asperiores quos vel veritatis, dicta, quisquam mollitia maiores perspiciatis laudantium! Soluta saepe, quaerat doloremque id sapiente cum laborum.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui quas velit odio nostrum eaque voluptates iure. Necessitatibus sunt distinctio unde neque hic velit veniam? Pariatur fugit cupiditate eius quaerat voluptatum? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit animi adipisci corporis odio laudantium cum inventore! Voluptatibus dicta libero voluptatum doloribus! Obcaecati esse aspernatur dolor minus qui accusamus nobis dolore? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro adipisci numquam modi asperiores quos vel veritatis, dicta, quisquam mollitia maiores perspiciatis laudantium! Soluta saepe, quaerat doloremque id sapiente cum laborum. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor similique officia suscipit necessitatibus asperiores, enim tempore vel consequatur aut at, soluta numquam hic esse ratione ab, accusamus odio cupiditate atque.</p>
+        </article>
+    </main>
+    <script>
+  function clickMenu() {
+    const burger = document.getElementById('burguer');
+
+    if (burger.style.display === 'block') {
+      burger.style.display = 'none';
+    } else {
+      burger.style.display = 'block';
+    }
+    }
+
+    function tam() {
+    const burger = document.getElementById('burguer');
+
+    if (window.innerWidth >= 650) {
+        burger.style.display = 'block';  // desktop: sempre visível
+    } else {
+        burger.style.display = 'none';   // celular: começa fechado
+    }
+    }
+    </script>
+</body>
+</html>

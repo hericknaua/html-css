@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: rgba(0, 0, 255, 0.521) ;
+        }
+
+        main {
+            border: 1px solid black;
+            max-width: 80%;
+            height: 800px;
+            margin: auto;
+            position: relative;
+        }
+
+        main h1 {
+            margin-top: 0px;
+            color: black;
+            text-align: center;
+            background-color: white;
+        }
+
+        div {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            background-color: white;
+            width: 600px;
+            max-width: 90%;
+            height: 50%;
+            border: 1px solid black;
+            padding: 5px;
+            margin: auto;
+            
+        }
+
+        div h1 {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+            color: black;
+        }
+
+        p {
+            padding: 7px;
+        }
+
+        input {
+            padding: 4px;
+        }
+
+        #envio {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Meu primeiro formulário</h1>
+        <div>
+            <form autocomplete="off" action="atalho.html">
+                <h1>Cadastre-se</h1>
+                <p>
+                    <label for="inome">Nome:</label>
+                    <input type="text" name="Nome" id="inome" required></p>
+                <p>
+                    <label for="isobre">Sobrenome:</label>
+                    <input type="text" name="Nome" id="isobre" required></p>
+                <p>
+                    <label for="iemail">Email:</label>
+                    <input type="email" name="email" id="iemail" required></p>
+                <p>
+                    <label for="isenha">Crie sua senha:</label>
+                    <input type="password" name="senha" id="isenha" required minlength="8" maxlength="15"></p>
+                <p>
+                    <label for="isenha2">Digite novamente sua senha:</label>
+                    <input type="password" name="senha2" id="isenha2" required minlength="8" maxlength="15"></p>
+                <p id="envio"><input type="submit" value="Enviar"></p>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

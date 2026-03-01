@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+#burguer {
+    display: none;
+    text-align: center;
+}
+
+
+header > nav > ul > li {
+    border: 1px solid gray;
+}
+
+nav > ul > li:hover {
+    background-color: rgb(163, 161, 161);
+}
+
+main {
+    width: 90vw;
+}
+
+nav li {
+    display: block;
+}
+
+div {
+    display: block;
+    background-color: rgb(66, 66, 66);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+div:hover {
+    background-color: white;
+    color: black;
+}
+

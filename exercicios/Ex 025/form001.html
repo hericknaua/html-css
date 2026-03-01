@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        div {
+            display: inline-block;
+            border: 1px solid black;
+            padding: 10px;
+            width: 500px;          
+        }
+
+        div h1 {
+            text-align: center;
+        }
+
+        input {
+            padding: 4px;
+        }
+
+        #envio {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Meu primeiro formulário</h1>
+    <div>
+        <form autocomplete="off" method="post" action="cadastro.py">
+            <h1>Cadastre-se</h1>
+            <p><label for="n1">Nome:</label>
+                <input type="text" name="Nome" id="n1"></p>
+            <p><label for="n2">Sobrenome:</label>
+                <input type="text" name="Nome" id="n2"></p>
+            <p><label for="n3">Email:</label>
+                <input type="email" name="email" id="n3"></p>
+            <p><label for="n4">Digite sua senha:</label>
+                <input type="password" name="senha" id="n4"></p>
+            <p><label for="n5">Digite novamente sua senha:</label>
+                <input type="password" name="senha2" id="n5"></p>
+            <p><label for="n6">Crie um PIN:</label>
+                <input type="number" name="Pin" id="n6"></p>
+            <p id="envio"><input type="submit" value="Enviar"></p>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+/* Estilo para a Tela */
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
+      
+header {
+    background-color: rgb(119, 116, 116);
+    color: rgb(221, 217, 217);
+
+}
+
+header h1 {
+    text-align: center;
+    padding-top: 50px;
+    font-size: 2.8em;
+    padding-bottom: 30px;
+}
+
+
+header menu ul {   
+    display: flex;
+    list-style-type: none;
+    background-color: black;
+    color: white;
+    
+}
+
+header menu li {
+    margin-left: 30px;
+    background-color: rgb(49, 50, 51);
+    padding: 10px;
+}
+
+header menu li:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    padding: 20px;
+    background-color: white;
+    color: black;
+    margin: auto;
+}
+
+main h2 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+main p {
+    line-height: 1.5em;
+}
